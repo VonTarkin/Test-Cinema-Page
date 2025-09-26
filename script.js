@@ -16,26 +16,20 @@ window.onload = function() {
 
     Array.from(seatButtons).forEach(button => {
         button.addEventListener('click', () => {
-            // Toggle dla klasy 'selected'
             button.classList.toggle('selected');
 
-            // Zmieniamy liczbę wybranych miejsc
             if (button.classList.contains('selected')) {
                 selectedCount++;
             } else {
                 selectedCount--;
             }
 
-            // Zmieniamy tekst przycisku
             seatTallyButton.textContent = `Pay for ${selectedCount} seats`;
 
-            // Zmieniamy widoczność przycisku
             if (selectedCount === 0) {
-                // Ukrywanie przycisku (płynnie)
                 seatTallyButton.style.opacity = 0;
                 seatTallyButton.style.visibility = 'hidden';
             } else {
-                // Pokazywanie przycisku (płynnie)
                 seatTallyButton.style.opacity = 1;
                 seatTallyButton.style.visibility = 'visible';
             }
