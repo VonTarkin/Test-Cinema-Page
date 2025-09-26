@@ -1,0 +1,226 @@
+
+body {
+    background: rgb(10, 10, 10);
+    overflow: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.navbar {
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    padding: 20px 10% 20px 5%;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgb(10, 10, 10);
+    height: 100px;
+}
+
+.navbar .nav-links {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+}
+
+.navbar .nav-links .nav-link {
+    color: black;
+    text-decoration: none;
+    font-size: 1.3rem;
+    padding: 10px;
+    border-radius: 20px;
+    background: orange;
+    border: 2px orange solid;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-logo {
+    color:white;
+    font-size: 1.7rem;
+    margin-right: 60px;
+    text-decoration: none;
+    text-shadow: rgb(122, 122, 122) 4px 4px;
+}
+
+.navbar .nav-links .nav-link:hover{
+    background-color: rgb(10, 10, 10);
+    color: white;
+}
+
+.movie-hero-section {
+    width: 100%;
+    margin-top: 100px;
+    background: white;
+    display: flex;
+    border-radius: 20px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+.movie-hero-section .movie-hero-section-image-wrapper .movie-image  {
+    width: 246px;
+    height: 365px;
+    border-radius: 20px;
+    border: 2px orange solid;
+}
+
+.movie-hero-section .hero-details {
+    margin-left: 100px;
+    border: 2px orange solid;
+    width: 100%;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.movie-hero-section .hero-details .movie-title {
+    text-shadow: rgb(163, 163, 163) 4px 4px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.movie-hero-section .hero-details .directors-actors {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.movie-hero-section .hero-details .description {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.ticket-selector-wrapper{
+    width: 100%;
+    min-width: 1400px;
+    margin: 0 auto; 
+}
+
+.image-wrapper {
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.image-wrapper .screen-image {
+    border-radius: 25%;
+    width: 80%;
+    height: 400px
+}
+
+.seats-wrapper {
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.seats {
+    display: grid;
+    min-width: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.seats-left {
+    grid-template-columns: repeat(5, 60px);
+}
+
+.seats-center {
+    grid-template-columns: repeat(10, 60px);
+}
+
+.seats-right {
+    grid-template-columns: repeat(5, 60px);
+}
+
+.seat-button {
+  width: 60px;
+  height: 60px;
+  min-width: 10px;  
+  max-width: 200px;  
+  background: green;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 2px black solid;
+}
+
+.seat-button:hover {
+    background-color: darkolivegreen;
+}
+
+.seat-button.selected {
+    color: white;
+    background-color: orange;
+}
+
+.seat-button.selected:hover {
+    color: white;
+    background-color: rgb(147, 81, 0);
+}
+
+.selected-seats-button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    background-color: orange;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.5s ease, visibility 0.5s ease;
+    opacity: 0;
+    border: 2px orange solid;
+}
+
+.selected-seats-button:hover {
+    background-color: rgb(10, 10, 10);
+    color: white;
+}
+
+.footer .footer-content {
+    margin-top: 30px;
+    padding: 0 50px 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer .policy-text {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.footer .footer-content .copyright-text {
+    color: orange;
+    font-weight: bold;
+}
+
+.footer .footer-content .policy-link {
+    background: orange;
+    border-radius: 20px;
+    font-size: 1rem;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s ease;
+    padding: 5px;
+    border: 2px orange;
+}
+
+.footer .footer-content .policy-link:hover {
+    background: rgb(10, 10, 10);
+    color: white;
+}
